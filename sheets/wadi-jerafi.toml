@@ -1,0 +1,17 @@
+title = "North H.36/Q. II Wadi Jerafi"
+nli_record_id = "990023675940205171"
+nli_fl_id = "FL35468295"
+map_filename = "wadi-jerafi"
+west = "34 30"
+north = "30 00"
+east = "35 00"
+south = "29 30"
+tlx = 799
+tly = 924
+blx = 793
+bly = 6170
+trx = 5373
+try = 922
+brx = 5384
+bry = 6163
+image_dimensions = [13921, 15000]

@@ -1,0 +1,17 @@
+title = "North H.36 Abda"
+nli_record_id = "990023675830205171"
+nli_fl_id = "FL35468102"
+map_filename = "abda"
+north = "31 00"
+south = "30 30"
+east = "35 00"
+west = "34 30"
+tlx = 817
+tly = 1047
+blx = 776
+bly = 6277
+trx = 5347
+try = 1071
+brx = 5345
+bry = 6303
+image_dimensions = [12586, 15000]

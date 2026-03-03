@@ -1,0 +1,17 @@
+title = "North H.36/K. III Wadi Geraia"
+nli_record_id = "990023675810205171"
+nli_fl_id = "FL33121424"
+map_filename = "wadi-geraia"
+west = "34 00"
+north = "30 30"
+east = "34 30"
+south = "30 00"
+tlx = 880
+tly = 976
+blx = 841
+bly = 6231
+trx = 5431
+try = 998
+brx = 5410
+bry = 6245
+image_dimensions = [13827, 15000]

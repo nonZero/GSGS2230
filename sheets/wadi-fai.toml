@@ -1,0 +1,17 @@
+title = "North H.36/F. III & pt. of IV Wadi Fai"
+nli_record_id = "990023675990205171"
+nli_fl_id = "FL35468330"
+map_filename = "wadi-fai"
+north = "31 30"
+south = "31 00"
+east = "35 30"
+west = "35 00"
+tlx = 923
+tly = 1034
+blx = 903
+bly = 6264
+trx = 5381
+try = 1042
+brx = 5385
+bry = 6272
+image_dimensions = [14000, 15000]

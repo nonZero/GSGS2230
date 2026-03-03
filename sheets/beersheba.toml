@@ -1,0 +1,17 @@
+title = "North H.36/E. IV Beersheba"
+nli_record_id = "990023675980205171"
+nli_fl_id = "FL35468226"
+map_filename = "beersheba"
+north = "31 30"
+south = "31 00"
+east = "35 00"
+west = "34 30"
+tlx = 729
+tly = 863
+blx = 741
+bly = 6133
+trx = 5183
+try = 852
+brx = 5234
+bry = 6117
+image_dimensions = [12863, 15000]

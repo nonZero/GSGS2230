@@ -1,0 +1,17 @@
+title = "North H.36/E. III Rafa"
+nli_record_id = "990023675970205171"
+nli_fl_id = "FL35468232"
+map_filename = "rafa"
+north = "31 30"
+south = "31 00"
+east = "34 30"
+west = "34 00"
+tlx = 890
+tly = 992
+blx = 896
+bly = 6196
+trx = 5370
+try = 984
+brx = 5403
+bry = 6179
+image_dimensions = [13145, 15000]

@@ -1,0 +1,17 @@
+title = "North H.36/L. III & pt. of IV Gebel Harun"
+nli_record_id = "990023675820205171"
+nli_fl_id = "FL35468176"
+map_filename = "gebel-harun"
+north = "30 30"
+south = "30 00"
+east = "35 30"
+west = "35 00"
+tlx = 718
+tly = 933
+blx = 727
+bly = 6174
+trx = 5200
+try = 922
+brx = 5246
+bry = 6156
+image_dimensions = [15212, 16982]

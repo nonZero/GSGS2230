@@ -1,0 +1,17 @@
+title = "North H.36/K.I El Kossaima"
+nli_record_id = "990023675880205171"
+nli_fl_id = "FL35468166"
+map_filename = "el-kossaima"
+north = "31 00"
+south = "30 30"
+east = "34 30"
+west = "34 00"
+tlx = 535
+tly = 943
+blx = 545
+bly = 6194
+trx = 5047
+try = 930
+brx = 5101
+bry = 6171
+image_dimensions = [12443, 15000]

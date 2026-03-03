@@ -1,0 +1,17 @@
+title = "North H.36/L.I & pt. of II Wadi el Jeib"
+nli_record_id = "990023675800205171"
+nli_fl_id = "FL35468147"
+map_filename = "wadi-el-jeib"
+west = "35 00"
+north = "31 00"
+east = "35 40"
+south = "30 30"
+tlx = 624
+tly = 1043
+blx = 655
+bly = 6284
+trx = 6627
+try = 1010
+brx = 6675
+bry = 6253
+image_dimensions = [15000, 14111]

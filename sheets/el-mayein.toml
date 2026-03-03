@@ -1,0 +1,17 @@
+title = "North H.36/K. IV El Mayein"
+nli_record_id = "990023675950205171"
+nli_fl_id = "FL33121428"
+map_filename = "el-mayein"
+west = "34 30"
+north = "30 30"
+east = "35 00"
+south = "30 00"
+tlx = 960
+tly = 1090
+blx = 946
+bly = 6355
+trx = 5466
+try = 1086
+brx = 5483
+bry = 6355
+image_dimensions = [13752, 15000]
